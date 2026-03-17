@@ -1,0 +1,452 @@
+[
+  {
+    "id": "user1",
+    "firstName": "Ali",
+    "lastName": "Yılmaz",
+    "email": "ali.yilmaz@example.com",
+    "role": "admin",
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-02-20T14:45:00Z"
+  },
+  {
+    "id": "user2",
+    "firstName": "Ayşe",
+    "lastName": "Kaya",
+    "email": "ayse.kaya@example.com",
+    "role": "user",
+    "createdAt": "2024-01-20T09:15:00Z",
+    "updatedAt": "2024-02-18T11:30:00Z"
+  },
+  {
+    "id": "user3",
+    "firstName": "Mehmet",
+    "lastName": "Demir",
+    "email": "mehmet.demir@example.com",
+    "role": "user",
+    "createdAt": "2024-01-22T14:20:00Z",
+    "updatedAt": "2024-02-15T16:40:00Z"
+  },
+  {
+    "id": "user4",
+    "firstName": "Zeynep",
+    "lastName": "Çelik",
+    "email": "zeynep.celik@example.com",
+    "role": "user",
+    "createdAt": "2024-01-25T11:45:00Z",
+    "updatedAt": "2024-02-10T09:20:00Z"
+  },
+  {
+    "id": "user5",
+    "firstName": "Mustafa",
+    "lastName": "Şahin",
+    "email": "mustafa.sahin@example.com",
+    "role": "user",
+    "createdAt": "2024-01-27T08:30:00Z",
+    "updatedAt": "2024-02-05T13:10:00Z"
+  },
+  {
+    "id": "user6",
+    "firstName": "Fatma",
+    "lastName": "Yıldız",
+    "email": "fatma.yildiz@example.com",
+    "role": "user",
+    "createdAt": "2024-01-28T16:20:00Z",
+    "updatedAt": "2024-02-25T10:05:00Z"
+  },
+  {
+    "id": "user7",
+    "firstName": "Ahmet",
+    "lastName": "Öztürk",
+    "email": "ahmet.ozturk@example.com",
+    "role": "user",
+    "createdAt": "2024-01-30T13:40:00Z",
+    "updatedAt": "2024-02-22T15:30:00Z"
+  },
+  {
+    "id": "user8",
+    "firstName": "Ece",
+    "lastName": "Aydın",
+    "email": "ece.aydin@example.com",
+    "role": "user",
+    "createdAt": "2024-02-01T10:10:00Z",
+    "updatedAt": "2024-02-27T12:45:00Z"
+  },
+  {
+    "id": "user9",
+    "firstName": "Burak",
+    "lastName": "Özdemir",
+    "email": "burak.ozdemir@example.com",
+    "role": "user",
+    "createdAt": "2024-02-03T09:25:00Z",
+    "updatedAt": "2024-02-28T14:20:00Z"
+  },
+  {
+    "id": "user10",
+    "firstName": "Selin",
+    "lastName": "Arslan",
+    "email": "selin.arslan@example.com",
+    "role": "admin",
+    "createdAt": "2024-02-05T15:50:00Z",
+    "updatedAt": "2024-02-26T11:15:00Z"
+  },
+  {
+    "id": "user11",
+    "firstName": "Can",
+    "lastName": "Doğan",
+    "email": "can.dogan@example.com",
+    "role": "user",
+    "createdAt": "2024-02-07T12:30:00Z",
+    "updatedAt": "2024-02-24T09:50:00Z"
+  },
+  {
+    "id": "user12",
+    "firstName": "Deniz",
+    "lastName": "Kılıç",
+    "email": "deniz.kilic@example.com",
+    "role": "user",
+    "createdAt": "2024-02-09T08:15:00Z",
+    "updatedAt": "2024-02-21T13:25:00Z"
+  },
+  {
+    "id": "user13",
+    "firstName": "Emre",
+    "lastName": "Aslan",
+    "email": "emre.aslan@example.com",
+    "role": "user",
+    "createdAt": "2024-02-10T14:45:00Z",
+    "updatedAt": "2024-02-19T16:10:00Z"
+  },
+  {
+    "id": "user14",
+    "firstName": "Gamze",
+    "lastName": "Çetin",
+    "email": "gamze.cetin@example.com",
+    "role": "user",
+    "createdAt": "2024-02-12T11:20:00Z",
+    "updatedAt": "2024-02-17T10:35:00Z"
+  },
+  {
+    "id": "user15",
+    "firstName": "Selim",
+    "lastName": "Erdoğan",
+    "email": "selim.erdogan@example.com",
+    "role": "user",
+    "createdAt": "2024-02-14T09:10:00Z",
+    "updatedAt": "2024-02-16T14:40:00Z"
+  },
+  {
+    "id": "user16",
+    "firstName": "Merve",
+    "lastName": "Şen",
+    "email": "merve.sen@example.com",
+    "role": "user",
+    "createdAt": "2024-02-16T15:30:00Z",
+    "updatedAt": "2024-02-23T11:55:00Z"
+  },
+  {
+    "id": "user17",
+    "firstName": "Kemal",
+    "lastName": "Yalçın",
+    "email": "kemal.yalcin@example.com",
+    "role": "user",
+    "createdAt": "2024-02-18T12:50:00Z",
+    "updatedAt": "2024-02-29T09:30:00Z"
+  },
+  {
+    "id": "user18",
+    "firstName": "Esra",
+    "lastName": "Aksoy",
+    "email": "esra.aksoy@example.com",
+    "role": "user",
+    "createdAt": "2024-02-20T10:25:00Z",
+    "updatedAt": "2024-03-01T13:15:00Z"
+  },
+  {
+    "id": "user19",
+    "firstName": "Ozan",
+    "lastName": "Kurt",
+    "email": "ozan.kurt@example.com",
+    "role": "user",
+    "createdAt": "2024-02-22T16:40:00Z",
+    "updatedAt": "2024-03-02T15:05:00Z"
+  },
+  {
+    "id": "user20",
+    "firstName": "Pınar",
+    "lastName": "Özkan",
+    "email": "pinar.ozkan@example.com",
+    "role": "admin",
+    "createdAt": "2024-02-24T13:15:00Z",
+    "updatedAt": "2024-03-03T10:20:00Z"
+  },
+  {
+    "id": "user21",
+    "firstName": "Serkan",
+    "lastName": "Şimşek",
+    "email": "serkan.simsek@example.com",
+    "role": "user",
+    "createdAt": "2024-02-26T09:50:00Z",
+    "updatedAt": "2024-03-04T14:10:00Z"
+  },
+  {
+    "id": "user22",
+    "firstName": "Gül",
+    "lastName": "Karataş",
+    "email": "gul.karatas@example.com",
+    "role": "user",
+    "createdAt": "2024-02-28T15:20:00Z",
+    "updatedAt": "2024-03-05T11:45:00Z"
+  },
+  {
+    "id": "user23",
+    "firstName": "Tolga",
+    "lastName": "Koç",
+    "email": "tolga.koc@example.com",
+    "role": "user",
+    "createdAt": "2024-03-01T12:10:00Z",
+    "updatedAt": "2024-03-06T09:30:00Z"
+  },
+  {
+    "id": "user24",
+    "firstName": "Yeliz",
+    "lastName": "Avcı",
+    "email": "yeliz.avci@example.com",
+    "role": "user",
+    "createdAt": "2024-03-03T10:35:00Z",
+    "updatedAt": "2024-03-07T16:20:00Z"
+  },
+  {
+    "id": "user25",
+    "firstName": "Umut",
+    "lastName": "Turan",
+    "email": "umut.turan@example.com",
+    "role": "user",
+    "createdAt": "2024-03-05T14:25:00Z",
+    "updatedAt": "2024-03-08T13:10:00Z"
+  },
+  {
+    "id": "user26",
+    "firstName": "Sevgi",
+    "lastName": "Yüksel",
+    "email": "sevgi.yuksel@example.com",
+    "role": "user",
+    "createdAt": "2024-03-07T11:15:00Z",
+    "updatedAt": "2024-03-09T10:05:00Z"
+  },
+  {
+    "id": "user27",
+    "firstName": "Berkay",
+    "lastName": "Polat",
+    "email": "berkay.polat@example.com",
+    "role": "user",
+    "createdAt": "2024-03-09T09:40:00Z",
+    "updatedAt": "2024-03-10T15:30:00Z"
+  },
+  {
+    "id": "user28",
+    "firstName": "Ceyda",
+    "lastName": "Özcan",
+    "email": "ceyda.ozcan@example.com",
+    "role": "user",
+    "createdAt": "2024-03-11T16:30:00Z",
+    "updatedAt": "2024-03-11T11:25:00Z"
+  },
+  {
+    "id": "user29",
+    "firstName": "Yusuf",
+    "lastName": "Korkmaz",
+    "email": "yusuf.korkmaz@example.com",
+    "role": "user",
+    "createdAt": "2024-03-13T13:05:00Z",
+    "updatedAt": "2024-03-12T14:15:00Z"
+  },
+  {
+    "id": "user30",
+    "firstName": "Elif",
+    "lastName": "Çakır",
+    "email": "elif.cakir@example.com",
+    "role": "admin",
+    "createdAt": "2024-03-15T10:20:00Z",
+    "updatedAt": "2024-03-13T09:40:00Z"
+  },
+  {
+    "id": "user31",
+    "firstName": "Arda",
+    "lastName": "Alp",
+    "email": "arda.alp@example.com",
+    "role": "user",
+    "createdAt": "2024-03-17T09:10:00Z",
+    "updatedAt": "2024-03-14T16:05:00Z"
+  },
+  {
+    "id": "user32",
+    "firstName": "Ceren",
+    "lastName": "Yavuz",
+    "email": "ceren.yavuz@example.com",
+    "role": "user",
+    "createdAt": "2024-03-19T15:45:00Z",
+    "updatedAt": "2024-03-15T13:30:00Z"
+  },
+  {
+    "id": "user33",
+    "firstName": "Erkan",
+    "lastName": "Solmaz",
+    "email": "erkan.solmaz@example.com",
+    "role": "user",
+    "createdAt": "2024-03-21T14:30:00Z",
+    "updatedAt": "2024-03-16T10:15:00Z"
+  },
+  {
+    "id": "user34",
+    "firstName": "Buse",
+    "lastName": "Ateş",
+    "email": "buse.ates@example.com",
+    "role": "user",
+    "createdAt": "2024-03-23T11:50:00Z",
+    "updatedAt": "2024-03-17T09:25:00Z"
+  },
+  {
+    "id": "user35",
+    "firstName": "Onur",
+    "lastName": "Bulut",
+    "email": "onur.bulut@example.com",
+    "role": "user",
+    "createdAt": "2024-03-25T08:25:00Z",
+    "updatedAt": "2024-03-18T14:50:00Z"
+  },
+  {
+    "id": "user36",
+    "firstName": "Ezgi",
+    "lastName": "Toprak",
+    "email": "ezgi.toprak@example.com",
+    "role": "user",
+    "createdAt": "2024-03-27T16:10:00Z",
+    "updatedAt": "2024-03-19T11:35:00Z"
+  },
+  {
+    "id": "user37",
+    "firstName": "Barış",
+    "lastName": "Gül",
+    "email": "baris.gul@example.com",
+    "role": "user",
+    "createdAt": "2024-03-29T13:35:00Z",
+    "updatedAt": "2024-03-20T10:10:00Z"
+  },
+  {
+    "id": "user38",
+    "firstName": "Meltem",
+    "lastName": "Demir",
+    "email": "meltem.demir@example.com",
+    "role": "user",
+    "createdAt": "2024-03-31T10:05:00Z",
+    "updatedAt": "2024-03-21T15:40:00Z"
+  },
+  {
+    "id": "user39",
+    "firstName": "Kaan",
+    "lastName": "Sarı",
+    "email": "kaan.sari@example.com",
+    "role": "user",
+    "createdAt": "2024-04-02T09:40:00Z",
+    "updatedAt": "2024-03-22T12:20:00Z"
+  },
+  {
+    "id": "user40",
+    "firstName": "İrem",
+    "lastName": "Taş",
+    "email": "irem.tas@example.com",
+    "role": "admin",
+    "createdAt": "2024-04-04T14:15:00Z",
+    "updatedAt": "2024-03-23T09:15:00Z"
+  },
+  {
+    "id": "user41",
+    "firstName": "Cenk",
+    "lastName": "Akar",
+    "email": "cenk.akar@example.com",
+    "role": "user",
+    "createdAt": "2024-04-06T11:30:00Z",
+    "updatedAt": "2024-03-24T16:30:00Z"
+  },
+  {
+    "id": "user42",
+    "firstName": "Seda",
+    "lastName": "Yücel",
+    "email": "seda.yucel@example.com",
+    "role": "user",
+    "createdAt": "2024-04-08T09:20:00Z",
+    "updatedAt": "2024-03-25T13:45:00Z"
+  },
+  {
+    "id": "user43",
+    "firstName": "Mert",
+    "lastName": "Çetin",
+    "email": "mert.cetin@example.com",
+    "role": "user",
+    "createdAt": "2024-04-10T16:50:00Z",
+    "updatedAt": "2024-03-26T10:30:00Z"
+  },
+  {
+    "id": "user44",
+    "firstName": "Aslı",
+    "lastName": "Kara",
+    "email": "asli.kara@example.com",
+    "role": "user",
+    "createdAt": "2024-04-12T13:10:00Z",
+    "updatedAt": "2024-03-27T09:05:00Z"
+  },
+  {
+    "id": "user45",
+    "firstName": "Tamer",
+    "lastName": "Ay",
+    "email": "tamer.ay@example.com",
+    "role": "user",
+    "createdAt": "2024-04-14T10:40:00Z",
+    "updatedAt": "2024-03-28T15:20:00Z"
+  },
+  {
+    "id": "user46",
+    "firstName": "Ebru",
+    "lastName": "Kaya",
+    "email": "ebru.kaya@example.com",
+    "role": "user",
+    "createdAt": "2024-04-16T09:15:00Z",
+    "updatedAt": "2024-03-29T12:10:00Z"
+  },
+  {
+    "id": "user47",
+    "firstName": "Cem",
+    "lastName": "Güneş",
+    "email": "cem.gunes@example.com",
+    "role": "user",
+    "createdAt": "2024-04-18T15:30:00Z",
+    "updatedAt": "2024-03-30T09:45:00Z"
+  },
+  {
+    "id": "user48",
+    "firstName": "Duygu",
+    "lastName": "Orman",
+    "email": "duygu.orman@example.com",
+    "role": "user",
+    "createdAt": "2024-04-20T12:20:00Z",
+    "updatedAt": "2024-03-31T14:30:00Z"
+  },
+  {
+    "id": "user49",
+    "firstName": "Özgür",
+    "lastName": "Deniz",
+    "email": "ozgur.deniz@example.com",
+    "role": "user",
+    "createdAt": "2024-04-22T10:05:00Z",
+    "updatedAt": "2024-04-01T11:15:00Z"
+  },
+  {
+    "id": "user50",
+    "firstName": "Şebnem",
+    "lastName": "Yıldırım",
+    "email": "sebnem.yildirim@example.com",
+    "role": "admin",
+    "createdAt": "2024-04-24T14:45:00Z",
+    "updatedAt": "2024-04-02T09:30:00Z"
+  }
+] 

@@ -1,0 +1,16 @@
+.app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+.MuiContainer-root {
+  flex-grow: 1;
+  padding-top: 24px;
+  padding-bottom: 24px;
+}

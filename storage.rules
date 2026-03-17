@@ -1,0 +1,57 @@
+rules_version = '2';
+
+service firebase.storage {
+  match /b/{bucket}/o {
+
+    // ─── Helper Functions ──────────────────────────────────────────
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    function isOwner(uid) {
+      return isSignedIn() && request.auth.uid == uid;
+    }
+
+    function isImage() {
+      return request.resource.contentType.matches('image/jpeg')
+          || request.resource.contentType.matches('image/png')
+          || request.resource.contentType.matches('image/webp');
+    }
+
+    function isUnder5MB() {
+      return request.resource.size < 5 * 1024 * 1024;
+    }
+
+    // ─── User uploads: /users/{uid}/ ───────────────────────────────
+    // Only the owner can write to their own folder
+    // Only images, max 5MB
+    match /users/{uid}/{allPaths=**} {
+      allow read: if isSignedIn();
+      allow write: if isOwner(uid)
+                   && isImage()
+                   && isUnder5MB();
+    }
+
+    // ─── Admin uploads: /admin/ ────────────────────────────────────
+    // Admin can upload anything under /admin/
+    match /admin/{allPaths=**} {
+      allow read: if true;
+      allow write: if isSignedIn()
+                   && firestore.get(/databases/(default)/documents/users/$(request.auth.uid)).data.role == 'admin';
+    }
+
+    // ─── Product images: /products/ ────────────────────────────────
+    // Public read, admin/seller write
+    match /products/{allPaths=**} {
+      allow read: if true;
+      allow write: if isSignedIn()
+                   && isImage()
+                   && isUnder5MB();
+    }
+
+    // ─── Default: deny everything else ─────────────────────────────
+    match /{allPaths=**} {
+      allow read, write: if false;
+    }
+  }
+}

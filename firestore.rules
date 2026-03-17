@@ -1,0 +1,103 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // ─── Helper Functions ────────────────────────────────────────────
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    function isOwner(uid) {
+      return isSignedIn() && request.auth.uid == uid;
+    }
+
+    function getUserRole() {
+      return get(/databases/$(database)/documents/users/$(request.auth.uid)).data.role;
+    }
+
+    function hasRole(role) {
+      return isSignedIn() && getUserRole() == role;
+    }
+
+    function isAdmin() {
+      return hasRole('admin');
+    }
+
+    function isAdminOrSeller() {
+      let role = getUserRole();
+      return isSignedIn() && (role == 'admin' || role == 'seller');
+    }
+
+    // ─── Users Collection ────────────────────────────────────────────
+    // Owner can read/write own doc; admin can read/write any user doc
+    match /users/{uid} {
+      allow read: if isOwner(uid) || isAdmin();
+      allow create: if isOwner(uid);
+      allow update: if isOwner(uid) || isAdmin();
+      allow delete: if isAdmin();
+
+      // Subcollections: cart, addresses, etc. — owner + admin only
+      match /{subcollection=**} {
+        allow read, write: if isOwner(uid) || isAdmin();
+      }
+    }
+
+    // ─── Products Collection ─────────────────────────────────────────
+    // Public read; create/update/delete only admin or seller
+    match /products/{productId} {
+      allow read: if true;
+      allow create: if isAdminOrSeller();
+      allow update: if isAdminOrSeller();
+      allow delete: if isAdmin();
+    }
+
+    // ─── Orders Collection ───────────────────────────────────────────
+    // Create: authenticated user, user_id must match auth uid
+    // Read: owner (user_id == auth.uid) or admin
+    // Update: admin only (status changes etc.)
+    // Delete: admin only
+    match /orders/{orderId} {
+      allow create: if isSignedIn()
+                    && request.resource.data.user_id == request.auth.uid;
+      allow read: if isSignedIn()
+                  && (resource.data.user_id == request.auth.uid || isAdmin());
+      allow update: if isAdmin();
+      allow delete: if isAdmin();
+    }
+
+    // ─── Seller Applications Collection ──────────────────────────────
+    // Create/read own: owner; admin can read/update all
+    match /sellerApplications/{applicationId} {
+      allow create: if isSignedIn()
+                    && request.resource.data.userId == request.auth.uid;
+      allow read: if isSignedIn()
+                  && (resource.data.userId == request.auth.uid || isAdmin());
+      allow update: if isAdmin();
+      allow delete: if isAdmin();
+    }
+
+    // ─── Currency Rates Collection ───────────────────────────────────
+    // Public read; admin write
+    match /currencyRates/{rateId} {
+      allow read: if true;
+      allow write: if isAdmin();
+    }
+
+    // ─── Treatment Packages (future feature) ─────────────────────────
+    match /treatmentPackages/{packageId} {
+      allow read: if true;
+      allow write: if isAdminOrSeller();
+    }
+
+    // ─── Quotations (future feature) ─────────────────────────────────
+    match /quotations/{quotationId} {
+      allow create: if isSignedIn()
+                    && request.resource.data.userId == request.auth.uid;
+      allow read: if isSignedIn()
+                  && (resource.data.userId == request.auth.uid || isAdmin());
+      allow update: if isAdmin();
+      allow delete: if isAdmin();
+    }
+  }
+}

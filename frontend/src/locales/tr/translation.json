@@ -1,0 +1,407 @@
+{
+  "common": {
+    "error": "Bir hata oluştu",
+    "loading": "Yükleniyor...",
+    "success": "İşlem başarılı",
+    "save": "Kaydet",
+    "cancel": "İptal",
+    "delete": "Sil",
+    "edit": "Düzenle",
+    "back": "Geri",
+    "next": "İleri",
+    "search": "Ara...",
+    "refresh": "Yenile",
+    "confirm": "Onayla",
+    "change": "Değiştir",
+    "currency": {
+      "code": "TRY",
+      "symbol": "₺"
+    }
+  },
+  "nav": {
+    "home": "Ana Sayfa",
+    "products": "Ürünler",
+    "cart": "Sepet",
+    "orders": "Siparişlerim",
+    "login": "Giriş Yap",
+    "register": "Kayıt Ol",
+    "logout": "Çıkış Yap",
+    "profile": "Profilim",
+    "account": "Hesabım",
+    "search": "Ürün Ara...",
+    "delivery": {
+      "title": "Teslimat Adresi",
+      "placeholder": "Adres giriniz",
+      "selectAddress": "Teslimat adresinizi seçin"
+    }
+  },
+  "admin": {
+    "title": "Yönetici Paneli",
+    "backToProfile": "Profile Dön",
+    "accessDenied": "Bu sayfaya erişim yetkiniz bulunmamaktadır. Sadece admin kullanıcılar erişebilir.",
+    "loadError": "Kullanıcılar yüklenirken bir hata oluştu.",
+    "useTestData": "Test verilerini kullan",
+    
+    "userManagement": "Kullanıcı Yönetimi",
+    "userManagementDesc": "Tüm kullanıcıları görüntüleyin, düzenleyin ve yönetin.",
+    
+    "productManagement": "Ürün Yönetimi",
+    "productManagementDesc": "Ürünleri ekleyin, düzenleyin ve yönetin.",
+    
+    "orderManagement": "Sipariş Yönetimi",
+    "orderManagementDesc": "Siparişleri görüntüleyin ve yönetin.",
+    
+    "siteSettings": "Site Ayarları",
+    "siteSettingsDesc": "Genel site ayarlarını yapılandırın.",
+    
+    "reports": "Raporlar",
+    "reportsDesc": "Satış ve performans raporlarını görüntüleyin.",
+
+    "dialog": {
+      "deleteUser": {
+        "title": "Kullanıcıyı Sil",
+        "message": "{email} kullanıcısını silmek istediğinizden emin misiniz? Bu işlem geri alınamaz.",
+        "cancel": "İptal",
+        "confirm": "Sil"
+      },
+      "changeRole": {
+        "title": "Kullanıcı Rolünü Değiştir",
+        "message": "{email} kullanıcısının rolünü {newRole} olarak değiştirmek istediğinizden emin misiniz?",
+        "cancel": "İptal",
+        "confirm": "Değiştir"
+      }
+    },
+
+    "tooltip": {
+      "cantChangeOwnRole": "Kendi rolünüzü değiştiremezsiniz",
+      "cantDeleteSelf": "Kendinizi silemezsiniz"
+    },
+
+    "notifications": {
+      "deleteSuccess": "Kullanıcı başarıyla silindi",
+      "deleteError": "Kullanıcı silinirken bir hata oluştu. Lütfen tekrar deneyin.",
+      "roleUpdateSuccess": "Kullanıcı rolü başarıyla güncellendi",
+      "roleUpdateError": "Kullanıcı rolü güncellenirken bir hata oluştu. Lütfen tekrar deneyin.",
+      "userNotFound": "Kullanıcı sistemde bulunamadı. Lütfen sayfayı yenileyip tekrar deneyin."
+    },
+
+    "table": {
+      "firstName": "Ad",
+      "lastName": "Soyad",
+      "email": "E-posta",
+      "role": "Rol",
+      "createdAt": "Kayıt Tarihi",
+      "updatedAt": "Son Güncelleme",
+      "actions": "İşlemler",
+      "noUsers": "Henüz kayıtlı kullanıcı bulunmamaktadır.",
+      "adminRole": "Yönetici",
+      "userRole": "Kullanıcı",
+      "edit": "Düzenle",
+      "delete": "Sil",
+      "rowsPerPage": "Sayfa başına satır",
+      "moreThan": "Toplam"
+    }
+  },
+  "auth": {
+    "signIn": "Giriş Yap",
+    "signUp": "Kayıt Ol",
+    "email": "E-posta",
+    "password": "Şifre",
+    "name": "Ad Soyad",
+    "confirmPassword": "Şifreyi Onayla",
+    "dontHaveAccount": "Hesabınız yok mu? Kayıt olun",
+    "alreadyHaveAccount": "Zaten hesabınız var mı? Giriş yapın",
+    "login": {
+      "title": "Giriş Yap",
+      "email": "E-posta",
+      "password": "Şifre",
+      "submit": "Giriş Yap",
+      "noAccount": "Hesabınız yok mu?",
+      "register": "Kayıt Ol",
+      "error": "Giriş yapılırken bir hata oluştu",
+      "success": "Başarıyla giriş yapıldı"
+    },
+    "register": {
+      "title": "Kayıt Ol",
+      "email": "E-posta",
+      "password": "Şifre",
+      "confirmPassword": "Şifre Tekrar",
+      "submit": "Kayıt Ol",
+      "haveAccount": "Zaten hesabınız var mı?",
+      "login": "Giriş Yap",
+      "error": "Kayıt olurken bir hata oluştu",
+      "success": "Başarıyla kayıt oldunuz"
+    },
+    "signUpButton": "Kayıt Ol",
+    "firstName": "Ad",
+    "lastName": "Soyad",
+    "emailAddress": "E-posta Adresi",
+    "registerFailed": "Kayıt olunamadı. Lütfen bilgilerinizi kontrol edin.",
+    "passwordMismatch": "Şifreler eşleşmiyor",
+    "errors": {
+      "invalidCredentials": "Geçersiz e-posta veya şifre",
+      "nameRequired": "Ad Soyad alanı zorunludur",
+      "emailRequired": "E-posta alanı zorunludur",
+      "emailInvalid": "Geçerli bir e-posta adresi giriniz",
+      "passwordRequired": "Şifre alanı zorunludur",
+      "passwordLength": "Şifre en az 6 karakter olmalıdır",
+      "passwordMatch": "Şifreler eşleşmiyor",
+      "registrationFailed": "Kayıt işlemi başarısız oldu"
+    }
+  },
+  "login": {
+    "title": "Giriş Yap",
+    "email": "E-posta",
+    "password": "Şifre",
+    "button": "Giriş Yap",
+    "noAccount": "Hesabınız yok mu? Kayıt olun",
+    "error": "Giriş yapılamadı. Lütfen bilgilerinizi kontrol edin."
+  },
+  "home": {
+    "hero": {
+      "title": "Emozon'a Hoş Geldiniz",
+      "subtitle": "İhtiyacınız Olan Her Şey İçin Tek Adres",
+      "cta": "Alışverişe Başla"
+    },
+    "cta": {
+      "title": "Alışverişe Başlamaya Hazır mısınız?",
+      "subtitle": "Binlerce memnun müşteriye katılın",
+      "register": "Hemen Kayıt Ol",
+      "browse": "Ürünlere Göz At"
+    },
+    "featured": {
+      "title": "Öne Çıkan Ürünler",
+      "subtitle": "En Çok Satan Ürünlerimizi Keşfedin",
+      "viewall": "Tümünü Görüntüle"
+    },
+    "features": {
+      "title": "Neden Bizi Tercih Etmelisiniz?",
+      "shipping": {
+        "title": "Hızlı Teslimat",
+        "description": "Siparişleriniz aynı gün kargoya verilir ve en hızlı şekilde size ulaştırılır"
+      },
+      "security": {
+        "title": "Güvenli Alışveriş",
+        "description": "En son güvenlik teknolojileri ile verileriniz ve ödemeleriniz güvende"
+      },
+      "support": {
+        "title": "7/24 Destek",
+        "description": "Uzman müşteri hizmetleri ekibimiz her zaman yanınızda"
+      },
+      "payment": {
+        "title": "Kolay Ödeme",
+        "description": "Tüm kredi kartları ve banka kartları ile güvenli ödeme imkanı"
+      }
+    }
+  },
+  "HOME": {
+    "FEATURED": {
+      "VIEWALL": "Tümünü Görüntüle"
+    }
+  },
+  "products": {
+    "title": "Ürünler",
+    "loadError": "Ürünler yüklenirken bir hata oluştu",
+    "category": "Kategori",
+    "allCategories": "Tüm Kategoriler",
+    "search": "Ürün, kategori veya marka ara...",
+    "price": "Fiyat",
+    "details": "Detaylar",
+    "addToCart": "Sepete Ekle",
+    "outOfStock": "Stokta Yok",
+    "inStock": "Stokta Var",
+    "reviews": "Değerlendirme",
+    "addedToCart": "Ürün sepete eklendi",
+    "errorAddingToCart": "Ürün sepete eklenirken bir hata oluştu",
+    "noResults": "Aramanızla eşleşen ürün bulunamadı",
+    "tryDifferentSearch": "Lütfen farklı anahtar kelimelerle tekrar deneyin",
+    "searchResults": "\"{{query}}\" için {{count}} sonuç bulundu",
+    "searchResultsTitle": "Arama Sonuçları",
+    "categories": {
+      "title": "Kategoriler",
+      "discounted": "İndirimli Ürünler",
+      "popular": "Popüler Ürünler",
+      "deals": "Fırsat Ürünleri",
+      "new": "Yeni Ürünler"
+    },
+    "sections": {
+      "mostAdded": "Sepete en çok eklenenler",
+      "trending": "En çok öne çıkanlar",
+      "new": "Yeni Ürünler",
+      "viewAll": "Tümünü Gör"
+    },
+    "featured": {
+      "title": "Öne Çıkan Ürünler",
+      "subtitle": "En Çok Satan Ürünlerimizi Keşfedin"
+    },
+    "popular": {
+      "title": "Popüler Ürünler",
+      "subtitle": "En Çok Tercih Edilen Ürünler"
+    },
+    "new": {
+      "title": "Yeni Ürünler",
+      "subtitle": "En Son Eklenen Ürünler"
+    },
+    "detail": {
+      "image": "Görsel",
+      "thumbnail": "Küçük görsel",
+      "discount": "İndirim",
+      "brand": "Marka",
+      "inStockCount": "adet stokta",
+      "addToFavorites": "Favorilere Ekle",
+      "compare": "Karşılaştır",
+      "fastDeliveryInfo": "Bugün sipariş verin, 1-2 iş günü içinde teslim edelim.",
+      "storePickup": "Mağazadan Teslim",
+      "storePickupInfo": "Siparişinizi size en yakın mağazamızdan teslim alabilirsiniz.",
+      "returnGuarantee": "İade Garantisi",
+      "returnInfo": "14 gün içinde koşulsuz iade imkanı.",
+      "description": "Ürün Açıklaması",
+      "specifications": "Teknik Özellikler",
+      "qualityInfo": "Ürünlerimiz yüksek kalite standartlarında üretilmektedir ve sıkı kalite kontrolünden geçmektedir.",
+      "contactInfo": "Daha fazla bilgi için müşteri hizmetleri ile iletişime geçebilirsiniz.",
+      "warranty": "Garanti",
+      "months": "ay",
+      "stockCode": "Stok Kodu",
+      "origin": "Menşei",
+      "madeIn": "Türkiye",
+      "customerReviews": "Müşteri Değerlendirmeleri",
+      "writeReview": "Değerlendirme Yap",
+      "similarProducts": "Benzer Ürünler",
+      "loadError": "Ürün detayları yüklenirken hata oluştu",
+      "loadErrorMessage": "Ürün detayları yüklenirken bir hata oluştu. Lütfen daha sonra tekrar deneyin.",
+      "productNotFound": "Ürün bulunamadı"
+    }
+  },
+  "cart": {
+    "title": "Sepetim",
+    "empty": "Sepetiniz boş",
+    "total": "Toplam",
+    "checkout": "Ödeme Yap",
+    "remove": "Kaldır",
+    "quantity": "Adet",
+    "continueShopping": "Alışverişe Devam Et"
+  },
+  "orders": {
+    "title": "Siparişlerim",
+    "noOrders": "Henüz siparişiniz yok",
+    "orderDate": "Sipariş Tarihi",
+    "orderNumber": "Sipariş Numarası",
+    "orderStatus": "Durum",
+    "orderTotal": "Toplam",
+    "orderDetails": "Sipariş Detayları"
+  },
+  "profile": {
+    "title": "Profilim",
+    "personalInfo": "Kişisel Bilgiler",
+    "email": "E-posta",
+    "name": "Ad Soyad",
+    "phone": "Telefon",
+    "address": "Adres",
+    "save": "Kaydet",
+    "changePassword": "Şifre Değiştir",
+    "currentPassword": "Mevcut Şifre",
+    "newPassword": "Yeni Şifre",
+    "confirmPassword": "Yeni Şifre Tekrar",
+    "updateSuccess": "Profil başarıyla güncellendi",
+    "updateError": "Profil güncellenirken bir hata oluştu",
+    "passwordChangeSuccess": "Şifre başarıyla değiştirildi",
+    "passwordChangeError": "Şifre değiştirilirken bir hata oluştu",
+    "logoutError": "Çıkış yapılırken bir hata oluştu",
+    
+    "orders": "Siparişler",
+    "ordersDescription": "Bir siparişi izleyin, iade edin, iptal edin, faturayı indirin veya tekrar satın alın.",
+    
+    "loginSecurity": "Giriş ve Güvenlik",
+    "securityDescription": "Parola, e-posta ve cep telefonu numarasını yönetin",
+    
+    "addresses": "Adresler",
+    "addressesDescription": "Varsayılan adresi düzenleyin, kaldırın veya ayarlayın.",
+    
+    "payments": "Ödemeler",
+    "paymentsDescription": "Ödeme yöntemlerini yönetin veya ekleyin ve işlemlerinizi görüntüleyin.",
+    
+    "prime": "Prime",
+    "primeDescription": "Üyeliğinizi yönetin, avantajları ve ödeme ayarlarını görüntüleyin.",
+    
+    "messageCenter": "Mesaj Merkezi",
+    "messageDescription": "Amazon'dan, satıcılardan ve alıcılardan gelen mesajları görüntüleyin veya yanıtlayın.",
+    
+    "contactUs": "Bize Ulaşın",
+    "contactDescription": "Self servis seçeneklerine, yardım makalelerine göz atın veya bize ulaşın.",
+    
+    "lists": "Listeler",
+    "listsDescription": "Listelerinizi görüntüleyin, değiştirin ve paylaşın veya yenilerini oluşturun",
+    
+    "mobileApp": "Mobil Uygulama",
+    "mobileDescription": "Amazon Uygulamasını indirin",
+    "adminPanel": {
+      "title": "Yönetici Paneli",
+      "description": "Ürünleri, kullanıcıları ve siparişleri yönetin"
+    },
+
+    "newAddress": "Yeni Adres Ekle",
+    "editAddress": "Adresi Düzenle",
+    "savedAddresses": "Kayıtlı Adresler",
+    "addNewAddress": "Yeni Adres Ekle",
+    "defaultAddress": "Varsayılan",
+    "setAsDefault": "Varsayılan Yap",
+    "addressTitle": "Adres Başlığı",
+    "fullName": "Ad Soyad",
+    "addressLine": "Adres",
+    "city": "Şehir",
+    "postalCode": "Posta Kodu",
+    "country": "Ülke",
+    "addressTitlePlaceholder": "Ev, İş vb.",
+    "deleteAddressTitle": "Adresi Sil",
+    "deleteAddressConfirm": "Bu adresi silmek istediğinizden emin misiniz? Bu işlem geri alınamaz.",
+    "addressUpdated": "Adres başarıyla güncellendi",
+    "addressAdded": "Adres başarıyla eklendi",
+    "addressDeleted": "Adres başarıyla silindi",
+    "addressSaveError": "Adres kaydedilirken bir hata oluştu",
+    "addressDeleteError": "Adres silinirken bir hata oluştu",
+    "addressLoadError": "Adresler yüklenirken bir hata oluştu",
+    "defaultAddressSet": "Varsayılan adres ayarlandı",
+    "defaultAddressError": "Varsayılan adres ayarlanırken bir hata oluştu",
+    "passwordRequirements": "Şifreniz en az 8 karakter uzunluğunda olmalıdır.",
+    "noAddresses": "Henüz kayıtlı adresiniz bulunmamaktadır.",
+    "countries": {
+      "Türkiye": "Türkiye",
+      "Amerika Birleşik Devletleri": "Amerika Birleşik Devletleri",
+      "Almanya": "Almanya",
+      "İngiltere": "İngiltere",
+      "Fransa": "Fransa",
+      "İtalya": "İtalya",
+      "İspanya": "İspanya",
+      "Rusya": "Rusya",
+      "Çin": "Çin",
+      "Japonya": "Japonya",
+      "Güney Kore": "Güney Kore",
+      "Hindistan": "Hindistan",
+      "Brezilya": "Brezilya",
+      "Kanada": "Kanada",
+      "Avustralya": "Avustralya",
+      "Yeni Zelanda": "Yeni Zelanda",
+      "Meksika": "Meksika",
+      "Arjantin": "Arjantin",
+      "Belçika": "Belçika",
+      "Hollanda": "Hollanda",
+      "Portekiz": "Portekiz",
+      "İsviçre": "İsviçre",
+      "Avusturya": "Avusturya",
+      "İsveç": "İsveç",
+      "Norveç": "Norveç",
+      "Danimarka": "Danimarka",
+      "Finlandiya": "Finlandiya",
+      "Yunanistan": "Yunanistan",
+      "Polonya": "Polonya",
+      "Çek Cumhuriyeti": "Çek Cumhuriyeti",
+      "Macaristan": "Macaristan",
+      "Romanya": "Romanya",
+      "Bulgaristan": "Bulgaristan",
+      "Ukrayna": "Ukrayna",
+      "İrlanda": "İrlanda",
+      "İzlanda": "İzlanda"
+    },
+    "selectAddress": "Teslimat Adresi Seçin"
+  }
+}
